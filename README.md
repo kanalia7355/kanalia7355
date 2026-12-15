@@ -1,55 +1,47 @@
-# 金糸雀 / kanalia7355
+# Hi, I'm 金糸雀 (kanalia) 👋
 
-Pythonを中心に、身近な課題を解決するツールや、研究・実験を支援する仕組みを開発しています。  
-Webアプリ、Discord Bot、画像処理、AIエージェントを活用した開発に取り組んでいます。研究室では、画像処理・最適化を扱っています。
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&vCenter=true&width=520&lines=Python+developer;Image+processing;Tools+for+research)](https://github.com/kanalia7355)
 
-## 主なプロジェクト
+- 🔭 画像処理×遺伝的アルゴリズムの研究
+- 🤖 Discord Bot開発
+- 🌱 学習中: Rust / Tauri, AIエージェント
 
-### [給与計算カレンダー](https://github.com/kanalia7355/salary-calender)
+## 🧰 Tech Stack
 
-自分の勤務・給与管理のために開発しているWebアプリです。  
-勤務情報から給与や交通費を計算し、支払元ごとの条件に応じた振込予定を管理します。勤務月と振込予定月を分けた集計や、実振込額との比較に対応しています。
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**使用技術：** TypeScript / React / Vite / Zustand / Supabase
-
-### [Agent Room](https://github.com/kanalia7355/AgentPost)
-
-CLI型AIエージェントの活動を、作業ディレクトリごとの「部屋」として可視化するWindowsアプリです。  
-ローカルやSSH接続先のプロセス、Git、tmuxなどから観測できる情報をまとめ、作業状況を確認できます。
-
-**使用技術：** Rust / Tauri 2 / Git / SSH
-
-### [RLkit — Research Loop Kit](https://github.com/kanalia7355/RLkit)
-
-AIエージェントによる実験・検証・分析・報告・次の提案を進めるためのシステムです。  
-研究方針の整理、実験の状態保存、中断・再開、実行履歴の記録を扱います。実装済みの機能、検証範囲、今後の拡張計画はリポジトリに記載しています。
-
-**使用技術：** Python / SQLite / CLI型AIエージェント
-
-## その他のプロジェクト
-
-研究室で体験型展示の作成を担当していたため、画像処理やAIを来場者が体験できる展示用アプリを複数公開しています。
-
-| プロジェクト | 内容 |
-|---|---|
-| [Computer Vision Lab](https://github.com/kanalia7355/cvlab) | カメラ映像に画像処理を適用し、処理の違いを比較する展示 |
-| [Gesture Controller](https://github.com/kanalia7355/gesgame) | 手の動きで操作するゲーム |
-| [Invisible Mirror](https://github.com/kanalia7355/mirror) | 人物領域を背景に置き換える画像合成の展示 |
-| [Human vs AI](https://github.com/kanalia7355/hvai) | 人間と画像分類モデルの回答を見比べるゲーム |
-| [exRAG](https://github.com/kanalia7355/exRAG) | コードや文書を取り込み、質問できるローカルRAG |
-
-## 技術・開発環境
-
-- **Python**：Bot開発、データ処理、研究・実験支援
-- **TypeScript / React**：Webアプリ、展示用インターフェース
-- **Rust / Tauri**：Windows向けデスクトップアプリ
-- **SQLite / PostgreSQL / Supabase**：データ保存、状態管理、認証
-- **OpenCV / MediaPipe**：画像処理、人物・手の認識
-- **Git / GitHub、Codex / Claude Code**：バージョン管理、AIエージェントを活用した開発
-
-## GitHub Stats
+## 📊 GitHub Stats
 
 [![GitHub Stats](./profile/stats.svg)](https://github.com/kanalia7355)
+[![GitHub Streak](./profile/streak.svg)](https://github.com/kanalia7355)
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=kanalia7355&layout=compact&langs_count=6)](https://github.com/kanalia7355?tab=repositories)
 
-コミット数は非公開リポジトリを含む2026年分のGitHub上のコミット貢献数です。使用言語カードは公開リポジトリのみを対象としています。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
+  <img alt="Contribution snake" src="./profile/snake.svg">
+</picture>
+
+<sub>コミット数は非公開リポジトリを含む2026年分のGitHub上のコミット貢献数です。使用言語カードは公開リポジトリのみを対象としています。</sub>
+
+## 📌 Featured
+
+- [**RLkit**](https://github.com/kanalia7355/RLkit) — 研究ループ支援CLI（Python / SQLite）
+- [**Agent Room**](https://github.com/kanalia7355/AgentPost) — Tauri製エージェント環境（Rust / Tauri 2）
+- [**給与計算カレンダー**](https://github.com/kanalia7355/salary-calender) — 勤務・給与管理Webアプリ（React / Supabase）
+
+<sub>展示用アプリ: [cvlab](https://github.com/kanalia7355/cvlab) · [gesgame](https://github.com/kanalia7355/gesgame) · [mirror](https://github.com/kanalia7355/mirror) · [hvai](https://github.com/kanalia7355/hvai) · [exRAG](https://github.com/kanalia7355/exRAG)</sub>
+
+## 📫 Contact
+
+[![X](https://img.shields.io/badge/X-@kanalia__735-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kanalia_735)
+![Discord](https://img.shields.io/badge/Discord-kanalia735-5865F2?style=for-the-badge&logo=discord&logoColor=white)
