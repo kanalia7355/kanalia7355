@@ -20,18 +20,11 @@
 ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📊 GitHub Stats
+## 📊 Most Used Languages
 
-[![GitHub Stats](./profile/stats.svg)](https://github.com/kanalia7355)
-[![GitHub Streak](./profile/streak.svg)](https://github.com/kanalia7355)
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=kanalia7355&layout=compact&langs_count=6)](https://github.com/kanalia7355?tab=repositories)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
-  <img alt="Contribution snake" src="./profile/snake.svg">
-</picture>
-
-<sub>コミット数は非公開リポジトリを含む2026年分のGitHub上のコミット貢献数です。使用言語カードは公開リポジトリのみを対象としています。</sub>
+<sub>公開リポジトリのみを対象としています。</sub>
 
 ## 📌 Featured
 
