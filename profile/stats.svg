@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">&#37329;&#31992;&#38592;&#12398; GitHub &#32113;&#35336;, Rank: B</title>
-        <desc id="descId">&#21512;&#35336;&#12467;&#12511;&#12483;&#12488;&#25968;  (2026) : 881, &#21512;&#35336; PR: 451, &#21512;&#35336; issue: 7, &#36002;&#29486;&#12375;&#12383;&#12522;&#12509;&#12472;&#12488;&#12522; （&#26152;&#24180;）: 249</desc>
+        <desc id="descId">&#21512;&#35336;&#12467;&#12511;&#12483;&#12488;&#25968;  (2026) : 892, &#21512;&#35336; PR: 464, &#21512;&#35336; issue: 8, &#36002;&#29486;&#12375;&#12383;&#12522;&#12509;&#12472;&#12488;&#12522; （&#26152;&#24180;）: 261</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 135.25133223584464;
+        stroke-dashoffset: 134.65031314028408;
       }
     }
   
@@ -158,7 +158,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >881</text>
+      >892</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >451</text>
+      >464</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >7</text>
+      >8</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -203,7 +203,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >249</text>
+      >261</text>
     </g>
   </g>
     </svg>
