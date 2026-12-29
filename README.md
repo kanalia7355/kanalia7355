@@ -20,6 +20,7 @@
 ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+## Language
 
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=kanalia7355&layout=compact&langs_count=6)](https://github.com/kanalia7355?tab=repositories)
 
@@ -28,9 +29,7 @@
 
 - [**RLkit**](https://github.com/kanalia7355/RLkit) — 研究ループ支援CLI（Python / SQLite）
 - [**Agent Room**](https://github.com/kanalia7355/AgentPost) — Tauri製エージェント環境（Rust / Tauri 2）
-- [**給与計算カレンダー**](https://github.com/kanalia7355/salary-calender) — 勤務・給与管理Webアプリ（React / Supabase）
 
-<sub>展示用アプリ: [cvlab](https://github.com/kanalia7355/cvlab) · [gesgame](https://github.com/kanalia7355/gesgame) · [mirror](https://github.com/kanalia7355/mirror) · [hvai](https://github.com/kanalia7355/hvai) · [exRAG](https://github.com/kanalia7355/exRAG)</sub>
 
 ## Contact
 
