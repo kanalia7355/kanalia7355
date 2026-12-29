@@ -5,6 +5,7 @@
 - 画像処理×遺伝的アルゴリズムの研究
 - Discord Bot開発
 - 学習中: Rust / Tauri, AIエージェント
+- OSS contributor
 
 ## Tech Stack
 
