@@ -2,11 +2,11 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&vCenter=true&width=520&lines=Python+developer;Image+processing;Tools+for+research)](https://github.com/kanalia7355)
 
-- 🔭 画像処理×遺伝的アルゴリズムの研究
-- 🤖 Discord Bot開発
-- 🌱 学習中: Rust / Tauri, AIエージェント
+- 画像処理×遺伝的アルゴリズムの研究
+- Discord Bot開発
+- 学習中: Rust / Tauri, AIエージェント
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
@@ -20,13 +20,11 @@
 ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📊 Most Used Languages
 
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=kanalia7355&layout=compact&langs_count=6)](https://github.com/kanalia7355?tab=repositories)
 
-<sub>公開リポジトリのみを対象としています。</sub>
 
-## 📌 Featured
+## Featured
 
 - [**RLkit**](https://github.com/kanalia7355/RLkit) — 研究ループ支援CLI（Python / SQLite）
 - [**Agent Room**](https://github.com/kanalia7355/AgentPost) — Tauri製エージェント環境（Rust / Tauri 2）
@@ -34,7 +32,7 @@
 
 <sub>展示用アプリ: [cvlab](https://github.com/kanalia7355/cvlab) · [gesgame](https://github.com/kanalia7355/gesgame) · [mirror](https://github.com/kanalia7355/mirror) · [hvai](https://github.com/kanalia7355/hvai) · [exRAG](https://github.com/kanalia7355/exRAG)</sub>
 
-## 📫 Contact
+## Contact
 
 [![X](https://img.shields.io/badge/X-@kanalia__735-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kanalia_735)
 ![Discord](https://img.shields.io/badge/Discord-kanalia735-5865F2?style=for-the-badge&logo=discord&logoColor=white)
